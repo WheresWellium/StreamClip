@@ -2,7 +2,7 @@
 
 When multiple agents work on StreamClip at once, conflicts come from **shared mutable files**, not from code compilation. This convention keeps chats from overwriting each other’s context.
 
-**Related:** `docs/SESSION_STATE.md` (compaction anchor) · `AGENTS.md` (durable prefs) · `.cursor/rules/conversation-compaction.mdc`
+**Related:** `docs/SESSION_STATE.md` (compaction anchor) · `AGENTS.md` (durable prefs) · `docs/DEV_PASSOFF.md` (onboarding pass-off) · `docs/CONFLUENCE.md` (Atlassian MCP) · `.cursor/rules/conversation-compaction.mdc`
 
 ---
 

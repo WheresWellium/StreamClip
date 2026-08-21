@@ -164,6 +164,8 @@ StreamClip task:
 
 | File | Role |
 |------|------|
+| `docs/DEV_PASSOFF.md` | Developer pass-off + development plan (start here when onboarding) |
+| `docs/CONFLUENCE.md` | Confluence MCP setup + publish workflow |
 | `docs/TECHNICAL_DESIGN.md` | System design |
 | `docs/GAP_ANALYSIS.md` | Known gaps |
 | `docs/distribution-runbook.md` | Publish ops |

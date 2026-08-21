@@ -23,6 +23,7 @@ Old customer pages (`BETA_DOWNLOAD`, quickstart, FAQ, known issues, tutorials) s
 | `MACOS_INSTALLER.md`, `DESKTOP_SIGNING.md`, `CLEAN_DESKTOP_VM_VERIFY.md`, `DESKTOP_*` | Builder / signing / desktop ship-gate runbooks |
 | `OPS_ALERTING.md`, `BETA_OBSERVABILITY.md`, `distribution-runbook.md` | Ops |
 | `PERFORMANCE.md`, `TECHNICAL_DESIGN.md`, `ADR-*`, `CREATOR_PLATFORM.md` | Architecture |
+| `DEV_PASSOFF.md`, `CONFLUENCE.md` | Developer pass-off + Confluence MCP publish workflow |
 | `commercial/`, `evidence/`, `superpowers/`, `design/`, `share/` | Internal research / specs |
 | `FIGMA_LINKS.md` (root stub) → `THEME_SKINS.md` + `design/FIGMA_LINKS.md` | Figma registers (do not publish) |
 
